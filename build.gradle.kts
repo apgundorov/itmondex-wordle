@@ -1,5 +1,5 @@
 plugins {
-    id("java")
+    application
 }
 
 group = "ru.yandex.practicum.wordle"
@@ -17,4 +17,11 @@ dependencies {
 
 tasks.test {
     useJUnitPlatform()
+}
+application {
+    mainClass.set("ru.yandex.practicum.wordle.Wordle")
+}
+
+tasks.run {
+    standardInput = System.`in`
 }
